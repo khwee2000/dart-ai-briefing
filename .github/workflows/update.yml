@@ -1,0 +1,79 @@
+name: 공시 수집 및 배포
+
+on:
+  schedule:
+    - cron: "30 9 * * 1-5"   # 평일 18:30 KST (UTC 09:30)
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "수집 날짜 YYYYMMDD (비우면 오늘)"
+        required: false
+  push:
+    branches: [main]
+    paths-ignore: ["docs/data/**", "README.md"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: briefing
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 의존성 설치
+        run: pip install -r requirements.txt pytest
+
+      - name: 테스트
+        run: pytest -q
+
+      - name: 공시 수집, 분류, 요약
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MAX_SUMMARIES: ${{ vars.MAX_SUMMARIES || '15' }}
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then
+            python -m pipeline.run --date "${{ inputs.date }}"
+          else
+            python -m pipeline.run
+          fi
+
+      - name: 데이터 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "data: $(TZ=Asia/Seoul date +%F) 공시 브리핑 갱신"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

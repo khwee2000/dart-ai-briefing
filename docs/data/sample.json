@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-03",
+ "mode": "sample",
+ "generated_at": "2026-12-03T12:12:37+09:00",
+ "stats": {
+  "total": 12,
+  "key": 6,
+  "summarized": 3,
+  "signals": {
+   "부정": 1,
+   "주의": 5,
+   "긍정": 4,
+   "중립": 2
+  }
+ },
+ "items": [
+  {
+   "rcept_no": "SAMPLE0007",
+   "corp_name": "바른제약(가상)",
+   "market": "KOSDAQ",
+   "stock_code": "",
+   "report_nm": "횡령ㆍ배임혐의발생",
+   "filer": "바른제약(가상)",
+   "url": null,
+   "category": "리스크",
+   "importance": 3,
+   "signal": "부정",
+   "is_correction": false,
+   "ai": null
+  },
+  {
+   "rcept_no": "SAMPLE0002",
+   "corp_name": "누리바이오(가상)",
+   "market": "KOSDAQ",
+   "stock_code": "",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "누리바이오(가상)",
+   "url": null,
+   "category": "자금조달",
+   "importance": 3,
+   "signal": "주의",
+   "is_correction": false,
+   "ai": {
+    "headline": "주주배정 후 실권주 일반공모 유상증자",
+    "bullets": [
+     "신주 1,200만 주 발행, 운영자금과 임상 비용 조달 목적",
+     "발행 주식 수가 기존 주식의 약 25% 수준으로 지분 희석 가능성"
+    ],
+    "key_figures": [
+     {
+      "label": "발행 주식 수",
+      "value": "1,200만 주"
+     },
+     {
+      "label": "예정 조달 금액",
+      "value": "약 480억 원"
+     },
+     {
+      "label": "증자 비율",
+      "value": "약 25%"
+     }
+    ],
+    "signal": "주의",
+    "signal_reason": "자금 확보는 긍정적이나 기존 주주 지분 희석 규모가 큼",
+    "model": "sample"
+   }
+  },
+  {
+   "rcept_no": "SAMPLE0004",
+   "corp_name": "다솜에너지(가상)",
+   "market": "KOSDAQ",
+   "stock_code": "",
+   "report_nm": "매출액또는손익구조30%(대규모법인은15%)이상변경",
+   "filer": "다솜에너지(가상)",
+   "url": null,
+   "category": "실적",
+   "importance": 3,
+   "signal": "주의",
+   "is_correction": false,
+   "ai": null
+  },
+  {
+   "rcept_no": "SAMPLE0008",
+   "corp_name": "새솔모빌리티(가상)",
+   "market": "KOSPI",
+   "stock_code": "",
+   "report_nm": "주요사항보고서(회사합병결정)",
+   "filer": "새솔모빌리티(가상)",
+   "url": null,
+   "category": "M&A·구조개편",
+   "importance": 3,
+   "signal": "주의",
+   "is_correction": false,
+   "ai": null
+  },
+  {
+   "rcept_no": "SAMPLE0010",
+   "corp_name": "자연소재(가상)",
+   "market": "KOSDAQ",
+   "stock_code": "",
+   "report_nm": "최대주주변경",
+   "filer": "자연소재(가상)",
+   "url": null,
+   "category": "지배구조",
+   "importance": 3,
+   "signal": "주의",
+   "is_correction": false,
+   "ai": null
+  },
+  {
+   "rcept_no": "SAMPLE0001",
+   "corp_name": "한빛반도체(가상)",
+   "market": "KOSPI",
+   "stock_code": "",
+   "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+   "filer": "한빛반도체(가상)",
+   "url": null,
+   "category": "주주환원",
+   "importance": 3,
+   "signal": "긍정",
+   "is_correction": false,
+   "ai": {
+    "headline": "300억 원 규모 자사주 매입 신탁 계약",
+    "bullets": [
+     "증권사와 6개월간 300억 원 규모 자기주식 취득 신탁 계약 체결",
+     "취득 목적은 주주가치 제고이며 소각 계획은 별도 공시 예정"
+    ],
+    "key_figures": [
+     {
+      "label": "계약 금액",
+      "value": "300억 원"
+     },
+     {
+      "label": "계약 기간",
+      "value": "6개월"
+     }
+    ],
+    "signal": "긍정",
+    "signal_reason": "유통 주식 수 감소와 주주환원 의지를 보여주는 공시",
+    "model": "sample"
+   }
+  },
+  {
+   "rcept_no": "SAMPLE0005",
+   "corp_name": "로운게임즈(가상)",
+   "market": "KOSDAQ",
+   "stock_code": "",
+   "report_nm": "주요사항보고서(전환사채권발행결정)",
+   "filer": "로운게임즈(가상)",
+   "url": null,
+   "category": "자금조달",
+   "importance": 2,
+   "signal": "주의",
+   "is_correction": false,
+   "ai": null
+  },
+  {
+   "rcept_no": "SAMPLE0003",
+   "corp_name": "가람건설(가상)",
+   "market": "KOSPI",
+   "stock_code": "",
+   "report_nm": "단일판매ㆍ공급계약체결",
+   "filer": "가람건설(가상)",
+   "url": null,
+   "category": "수주·계약",
+   "importance": 2,
+   "signal": "긍정",
+   "is_correction": false,
+   "ai": {
+    "headline": "최근 매출 대비 18% 규모 공사 수주",
+    "bullets": [
+     "물류센터 신축 공사 단일 계약 체결",
+     "계약 기간은 약 2년으로 매출 인식이 분산될 예정"
+    ],
+    "key_figures": [
+     {
+      "label": "계약 금액",
+      "value": "1,850억 원"
+     },
+     {
+      "label": "매출액 대비",
+      "value": "18.2%"
+     }
+    ],
+    "signal": "긍정",
+    "signal_reason": "연 매출 대비 의미 있는 규모의 신규 수주",
+    "model": "sample"
+   }
+  },
+  {
+   "rcept_no": "SAMPLE0006",
+   "corp_name": "마루화학(가상)",
+   "market": "KOSPI",
+   "stock_code": "",
+   "report_nm": "현금ㆍ현물배당결정",
+   "filer": "마루화학(가상)",
+   "url": null,
+   "category": "주주환원",
+   "importance": 2,
+   "signal": "긍정",
+   "is_correction": false,
+   "ai": null
+  },
+  {
+   "rcept_no": "SAMPLE0009",
+   "corp_name": "아름식품(가상)",
+   "market": "KOSPI",
+   "stock_code": "",
+   "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+   "filer": "아름식품(가상)",
+   "url": null,
+   "category": "수주·계약",
+   "importance": 1,
+   "signal": "긍정",
+   "is_correction": true,
+   "ai": null
+  },
+  {
+   "rcept_no": "SAMPLE0012",
+   "corp_name": "가람건설(가상)",
+   "market": "KOSPI",
+   "stock_code": "",
+   "report_nm": "기업설명회(IR)개최(안내공시)",
+   "filer": "가람건설(가상)",
+   "url": null,
+   "category": "IR",
+   "importance": 1,
+   "signal": "중립",
+   "is_correction": false,
+   "ai": null
+  },
+  {
+   "rcept_no": "SAMPLE0011",
+   "corp_name": "한빛반도체(가상)",
+   "market": "KOSPI",
+   "stock_code": "",
+   "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "홍길동",
+   "url": null,
+   "category": "지분변동",
+   "importance": 1,
+   "signal": "중립",
+   "is_correction": false,
+   "ai": null
+  }
+ ]
+}
